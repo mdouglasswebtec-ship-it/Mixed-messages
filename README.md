@@ -18,7 +18,20 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your computer.
 
 ## Usage
 
-To run the fortune cookie generator, use the following command in your terminal:
+### Web Version (Recommended)
+
+1. Open `index.html` in your web browser, or
+2. Start a local server:
+   ```bash
+   python3 -m http.server 8000
+   ```
+   Then visit `http://localhost:8000` in your browser
+
+Click the fortune cookie to reveal your fortune! Get a new fortune anytime by clicking the button.
+
+### Command Line Version
+
+To run the fortune cookie generator in your terminal:
 
 ```bash
 node script.js

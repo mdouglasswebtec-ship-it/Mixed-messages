@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortune Cookie Generator 🥠</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🥠 Daily Fortune Cookie Generator 🥠</h1>
+            <p class="subtitle">Click the fortune cookie to reveal your destiny!</p>
+        </header>
+        
+        <div class="fortune-cookie" id="fortuneCookie">
+            <div class="cookie-emoji">🥠</div>
+            <p class="click-text">Click me!</p>
+        </div>
+        
+        <div class="fortune-display" id="fortuneDisplay" style="display: none;">
+            <div class="fortune-card">
+                <h2>Your Fortune Cookie</h2>
+                
+                <div class="fortune-section">
+                    <h3>📜 Fortune</h3>
+                    <p id="fortune"></p>
+                </div>
+                
+                <div class="fortune-section">
+                    <h3>💡 Wisdom</h3>
+                    <p id="wisdom"></p>
+                </div>
+                
+                <div class="fortune-section">
+                    <h3>✨ Today's Guidance</h3>
+                    <p id="action"></p>
+                </div>
+                
+                <div class="fortune-section">
+                    <h3>🍀 Lucky Numbers</h3>
+                    <p id="luckyNumbers"></p>
+                </div>
+                
+                <button id="newFortune">Get Another Fortune</button>
+            </div>
+        </div>
+        
+        <footer>
+            <p>May your fortune bring you joy and luck! ✨</p>
+        </footer>
+    </div>
+    
+    <script src="browser.js"></script>
+</body>
+</html>
